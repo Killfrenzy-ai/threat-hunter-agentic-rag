@@ -1,0 +1,46 @@
+--- Cybersecurity Glossary ---
+
+Adware: Software that displays unwanted advertisements on your computer, often in pop-up windows.
+
+Advanced Persistent Threat (APT): A sophisticated, long-term attack where an intruder gains unauthorized access to a network and remains undetected for an extended period. The goal is typically to monitor network activity and steal data, rather than cause immediate damage.
+
+Backdoor: A covert method of bypassing normal authentication or security controls to gain unauthorized access to a system.
+
+Botnet: A network of compromised computers (bots) controlled by a single attacker (bot-herder) to carry out coordinated attacks, such as Distributed Denial-of-Service (DDoS) or spam campaigns.
+
+Command and Control (C2): The server or infrastructure used by an attacker to send commands to compromised systems (bots) and receive stolen data.
+
+Distributed Denial-of-Service (DDoS): An attack that floods a target server or network with overwhelming traffic from multiple sources (often a botnet), making the service unavailable to legitimate users.
+
+Exploit: A piece of code or sequence of commands that takes advantage of a bug or vulnerability in software or hardware to cause unintended behavior, often to gain control of a system.
+
+Fileless Malware: A type of malicious software that operates entirely in a computer's memory (RAM) rather than writing files to the hard drive. This makes it difficult for traditional antivirus software to detect.
+
+Indicator of Compromise (IOC): A piece of digital evidence or artifact (like an IP address, file hash, or domain name) that indicates a security breach has likely occurred.
+
+Keylogger: Malware that secretly records every keystroke a user makes, often to steal passwords, credit card numbers, and other sensitive information.
+
+Lateral Movement: The technique attackers use to move through a compromised network, escalating privileges and seeking high-value assets after gaining an initial foothold.
+
+Malware: Short for "malicious software." A broad term for any software designed to cause damage, disrupt operations, or gain unauthorized access to a computer system.
+
+Phishing: A social engineering attack that uses deceptive emails, messages, or websites to trick individuals into revealing sensitive information, such as login credentials or financial data.
+
+Ransomware: A type of malware that encrypts a victim's files, making them inaccessible. The attacker then demands a ransom payment (usually in cryptocurrency) in exchange for the decryption key.
+
+Rootkit: A collection of malicious software tools designed to gain administrator-level (root) control over a system while remaining hidden.
+
+Spyware: Malware that secretly monitors a user's activity, collects personal information, and sends it to an attacker.
+
+Trojan (or Trojan Horse): Malware that disguises itself as legitimate or useful software. Once activated, it can perform malicious actions, such as stealing data or installing other malware (like backdoors or ransomware).
+
+Virus: A type of malicious code that attaches itself to legitimate programs. It requires human action (like opening the file) to spread and execute its payload.
+
+Vulnerability: A weakness or flaw in software, hardware, or organizational processes that an attacker can exploit to compromise security.
+
+Web Shell: A malicious script uploaded to a web server that allows an attacker to execute commands on the server remotely.
+
+Worm: A standalone piece of malware that replicates itself to spread to other computers, often by exploiting a vulnerability in a network. Unlike a virus, it does not need to attach to an existing program and can spread automatically.
+
+Zero-Day (or 0-day): A vulnerability that is unknown to the software vendor or the public. An exploit that targets a zero-day vulnerability is particularly dangerous because no patch or fix exists.
+---

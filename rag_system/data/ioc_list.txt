@@ -1,0 +1,19 @@
+IOC Collection — C2 Servers, Domains & High-Risk Indicators  
+*(Populate with your organisation’s own data plus open-source feed entries)*
+
+C2 IPs:
+123.45.67.89  – Reported use by threat actor APT41 for initial access & C2 channels  
+98.76.54.32   – Known C2 server infrastructure used in ransomware campaigns
+
+Domains:
+malicious-domain.ru       – Phishing & C2 domain used by multiple affiliates  
+badnews-update[.]com      – Fake update domain used to deliver info-stealer + ransomware
+
+File hashes (SHA-256):
+8b7c3f2eda56… – Sample associated with Cobalt Strike beacon  
+a12c9f099b4e… – Ransomware loader dropped in industrial control system attack  
+
+Notes:
+- Remove IOCs from active use once blocked or cleaned; maintain archive of historical IOCs.  
+- Cross-reference IOCs with threat feed timestamps and any related post-incident reports.  
+- Use this IOC list to feed your RAG queries (for example: “What threat actor is known to use IP 123.45.67.89?”)  

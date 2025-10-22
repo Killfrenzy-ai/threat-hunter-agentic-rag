@@ -1,0 +1,47 @@
+--- Threat Actor Report: APT41 ---
+
+Alias: BARIUM, Wicked Panda, Wicked Spider, Brass Typhoon, G0096
+
+Origin: China, state-sponsored
+
+Overview:
+APT41 is a prolific Chinese state-sponsored threat group known for its dual-mission operations. It conducts both cyber espionage for national security objectives and financially-motivated cybercrime for personal gain. This unique blend makes them a versatile and persistent threat. They have been active since at least 2012.
+
+Target Industries:
+APT41 targets a wide range of sectors, including:
+- Government
+- Healthcare
+- Telecommunications
+- High-Tech
+- Software and Video Game Industry
+- Education
+- Finance
+- Manufacturing
+
+Common Tactics, Techniques, and Procedures (TTPs):
+
+Initial Access:
+- Exploit Public-Facing Application (T1190): The group is known for aggressively exploiting known vulnerabilities in internet-facing applications, such as SQL injection (SQLi) and vulnerabilities in web applications.
+- Spear-Phishing (T1566): APT41 frequently uses spear-phishing emails, sometimes with malicious LNK files or other attachments, to gain an initial foothold.
+- Supply Chain Compromise (T1195): The group has a history of compromising legitimate software and injecting malicious code, which is then distributed to victims.
+
+Execution:
+- Command and Scripting Interpreter (T1059): The group leverages PowerShell and Windows Command Shell for execution.
+- Web Shells (T1505.003): APT41 deploys web shells like ANTSWORD and BLUEBEAM on compromised servers for persistence and execution.
+
+Defense Evasion:
+- DLL Side-Loading (T1574.002): Used to load malicious payloads by abusing legitimate, signed applications.
+- Process Hollowing (T1055.012): The group injects its malware into legitimate system processes (like svchost.exe) to evade detection.
+- Match Legitimate Name or Location (T1036.005): Malware is often disguised with legitimate-sounding names (e.g., w3wp.exe) or placed in common system directories.
+
+Command and Control (C2):
+- Web Protocols (T1071.001): Commonly uses HTTP and HTTPS for C2 communications.
+- DNS (T1071.004): Has been observed using DNS for C2.
+- Use of Legitimate Services: In a recent campaign, APT41 was observed using Google Calendar events for command and control, hiding their traffic within legitimate network activity.
+
+Tools Used:
+- Cobalt Strike: A primary tool used for post-exploitation and lateral movement.
+- Reconnaissance Tools: Nmap, Sqlmap, Acunetix, and other subdomain enumeration tools.
+- Custom Malware: The group uses a large arsenal of custom malware families, including DUSTPAN (dropper) and DUSTTRAP (plugin framework).
+
+---

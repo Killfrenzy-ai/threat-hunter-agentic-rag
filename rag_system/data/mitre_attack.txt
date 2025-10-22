@@ -1,0 +1,72 @@
+--- MITRE ATT&CK Enterprise Framework ---
+
+Tactic: Initial Access
+Technique ID: T1190
+Technique Name: Exploit Public-Facing Application
+Description: Adversaries may attempt to exploit a weakness in an Internet-facing host or system to initially access a network. The weakness in the system can be a software bug, a temporary glitch, or a misconfiguration. Exploited applications are often websites/web servers, but can also include databases (like SQL), standard services (like SMB or SSH), and any other system with Internet-accessible open sockets.
+
+Procedure Examples for T1190:
+- Group ID: G0096
+  Name: APT41
+  Description: APT41 exploited CVE-2020-10189 against Zoho ManageEngine Desktop Central, and CVE-2019-19781 to compromise Citrix Application Delivery Controllers (ADC). APT41 also leveraged vulnerabilities such as ProxyLogon or SQL injection for initial access.
+- Group ID: G0016
+  Name: APT29
+  Description: APT29 has exploited CVE-2019-19781 for Citrix, CVE-2019-11510 for Pulse Secure VPNs, CVE-2018-13379 for FortiGate VPNs, and CVE-2019-9670 in Zimbra software to gain access.
+
+Mitigations for T1190:
+- ID: M1051
+  Name: Update Software
+  Description: Update software regularly by employing patch management for externally exposed applications.
+- ID: M1050
+  Name: Exploit Protection
+  Description: Web Application Firewalls may be used to limit exposure of applications to prevent exploit traffic from reaching the application.
+- ID: M1016
+  Name: Vulnerability Scanning
+  Description: Regularly scan externally facing systems for vulnerabilities and establish procedures to rapidly patch systems when critical vulnerabilities are discovered.
+
+---
+
+Tactic: Initial Access
+Technique ID: T1566
+Technique Name: Phishing
+Description: Adversaries may send phishing messages to victims to gain access to victim systems. Phishing messages are typically delivered via email, but can also be delivered via other means. All forms of phishing are electronically delivered social engineering.
+
+Sub-techniques:
+- ID: T1566.001
+  Name: Spearphishing Attachment
+  Description: Adversaries may send spearphishing emails with a malicious attachment in an attempt to gain access to victim systems. Spearphishing attachment is a specific variant of spearphishing.
+- ID: T1566.002
+  Name: Spearphishing Link
+  Description: Adversaries may send spearphishing emails with a link to a malicious website in an attempt to gain access to victim systems. Spearphishing link is a specific variant of spearphishing.
+
+---
+
+Tactic: Execution
+Technique ID: T1059
+Technique Name: Command and Scripting Interpreter
+Description: Adversaries may abuse command and scripting interpreters to execute commands, scripts, or binaries. These interfaces and languages provide ways of interacting with computer systems and are a common feature of operating systems.
+
+Sub-techniques:
+- ID: T1059.001
+  Name: PowerShell
+  Description: Adversaries may abuse PowerShell commands and scripts for execution. PowerShell is a powerful interactive command-line interface and scripting language included in the Windows operating system.
+- ID: T1059.003
+  Name: Windows Command Shell
+  Description: Adversaries may abuse the Windows Command Shell for execution. The Windows Command Shell (cmd.exe) is the default command-line interpreter on Windows.
+- ID: T1059.005
+  Name: Visual Basic
+  Description: Adversaries may abuse Visual Basic (VB) for execution. VB is a programming language created by Microsoft and supported in the .NET framework.
+
+---
+
+Tactic: Credential Access
+Technique ID: T1003
+Technique Name: OS Credential Dumping
+Description: Adversaries may attempt to dump credentials to obtain account login and credential material, normally in the form of a hash or a clear text password, from the operating system and software. Credentials can then be used to perform Lateral Movement and access restricted information.
+
+Sub-techniques:
+- ID: T1003.001
+  Name: LSASS Memory
+  Description: Adversaries may attempt to access credential material stored in the process memory of the Local Security Authority Subsystem Service (LSASS). After a user logs on, the system generates and stores a varietyd of credential materials in LSASS process memory.
+
+---
